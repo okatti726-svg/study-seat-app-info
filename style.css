@@ -1,0 +1,21 @@
+:root {
+  color-scheme: light dark;
+  font-family: system-ui, sans-serif;
+  line-height: 1.75;
+}
+
+main {
+  margin: 3rem auto;
+  max-width: 46rem;
+  padding: 0 1.25rem;
+}
+
+h1, h2 {
+  line-height: 1.35;
+}
+
+nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
